@@ -8,7 +8,12 @@ Haz lo siguiente:
 
 2. Ejecuta el fichero `main.py` e introduce tu nombre
     - Obtendrás el ticker/símbolo de la compañía a analizar
+
+        Your ticket is:  BSX - Your problem is:  Problema C
+
     - Obtendrás la pregunta a analizar
+
+        Description:  ¿El precio se mueve más entre el cierre y la apertura siguiente, o durante la sesión? Tip: log(open/close) vs log(close/open)
 
 3. Desarrolla el análisis de la pregunta en un Jupyter notebook. 
    - Copia en el notebook el ticker y el problema que te asignó `main.py`.
